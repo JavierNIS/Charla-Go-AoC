@@ -1,0 +1,7 @@
+# Advent of Code asks not to redistribute puzzle inputs
+input.txt
+inputs/
+
+# Build output
+/bin/
+*.exe
